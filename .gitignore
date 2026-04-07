@@ -1,0 +1,59 @@
+# -------------------------
+# Python Standard
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Env
+venv/
+.env/
+.env.*
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+# OS Stuff
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Logs / Temp
+# -------------------------
+*.log
+*.tmp
+
+# -------------------------
+# Deine spezifischen Sachen
+# -------------------------
+
+# PDFs (alle generierten Charts)
+*.pdf
+
+# Stats JSONs (deine Tracking-Files)
+stats_*.json
+minute_stats.json
+
+# Falls du ALLE JSONs ignorieren willst (optional)
+# *.json
+
+# -------------------------
+# Build / Output
+# -------------------------
+_pdfs/
+yahoo_finance_charts/
+
+# -------------------------
+# Sonstiges
+# -------------------------
+node_modules/
+dist/
+build/
